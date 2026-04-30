@@ -1,0 +1,7 @@
+replicaCount: 1
+image:
+  repository: lakshaywalia666/cloud-native-pos
+  tag: "latest"
+service:
+  type: LoadBalancer
+  port: 5000
