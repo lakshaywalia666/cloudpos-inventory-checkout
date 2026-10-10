@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Offline POS - {% block title %}{% endblock %}</title>
+    <title>CloudPOS - {% block title %}{% endblock %}</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <script>
         // Set theme class immediately on load from localStorage
@@ -15,7 +15,7 @@
 <body>
     <header>
         <nav>
-            <a href="{{ url_for('index') }}">🛍️ POS Terminal</a>
+            <a href="{{ url_for('index') }}">🛍️ CloudPOS Terminal</a>
             <a href="{{ url_for('customers') }}">👥 Customer Data</a>
             <a href="{{ url_for('products') }}">📦 Inventory</a>
             <a href="{{ url_for('analysis') }}">📊 Business Analysis</a>
@@ -44,7 +44,7 @@
     
     <footer>
         <p style="text-align: center; font-size: 0.8em; color: #6c757d; margin-top: 40px;">
-            Owner- WL Systems | &copy; 2025 Offline POS System
+            Owner- WL Systems | &copy; 2025 CloudPOS System
         </p>
     </footer>
 
