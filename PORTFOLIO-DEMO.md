@@ -1,7 +1,3 @@
-# CloudPOS Retail Platform: portfolio demonstration
+# Demo verification
 
-Flask point-of-sale application with PostgreSQL and cloud-native delivery.
-
-These images contain the cleaned application source, without production databases or private configuration. They are stored in a private Docker Hub repository. Runtime secrets are supplied by the local demo launcher.
-
-- `lakshaywalia666/portfolio-demos:cloudpos-retail-platform-20261010-1`
+Use Dockerfile.demo for the Flask/SQLite local demo. Only synthetic data is seeded. Kubernetes files are reference configuration. Old infrastructure and database screenshots have been removed.
